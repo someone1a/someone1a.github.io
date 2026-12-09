@@ -1,441 +1,57 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Walter Carrasco | Front-End Developer</title>
-  <meta
-    name="description"
-    content="Front-End Developer from Argentina building modern, fast and user-focused web applications with Angular, JavaScript and Tailwind."
-  />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
-  <style>
-    html {
-      scroll-behavior: smooth;
-    }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Walter Carrasco | Software Developer & Streaming Infrastructure</title>
+<meta name="description" content="Walter Carrasco, desarrollador de software de Argentina. Aplicaciones web, Rust, infraestructura de streaming y productos digitales.">
+<meta property="og:title" content="Walter Carrasco — Software Developer">
+<meta property="og:description" content="Productos digitales, software nativo e infraestructura de streaming.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://waltercarrasco.dev.ar/">
+<link rel="canonical" href="https://waltercarrasco.dev.ar/">
+<meta name="theme-color" content="#0b1019">
+<style>
+:root{color-scheme:dark;--bg:#0b1019;--panel:#111a28;--text:#f0f5fc;--muted:#aab9cc;--accent:#82b8ff;--line:#28374b}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:6rem}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#172c46 0,transparent 36rem),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--accent);text-underline-offset:4px}button{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:8px;padding:.35rem .65rem;cursor:pointer}button[aria-pressed=true]{background:#233a57;border-color:var(--accent)}:focus-visible{outline:3px solid #a8cbff;outline-offset:4px}.wrap{max-width:1120px;margin:auto;padding-inline:clamp(18px,5vw,48px)}header{position:sticky;top:0;z-index:5;background:#0b1019f2;border-bottom:1px solid var(--line)}nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-block:14px}.brand{font-weight:800;color:var(--text);text-decoration:none}.navlinks,.lang,.actions{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}.navlinks a{text-decoration:none;color:var(--muted);font-size:.9rem}.lang{gap:.4rem}.skip{position:absolute;left:12px;top:-100px;background:var(--bg);padding:12px;z-index:10}.skip:focus{top:8px}.hero{padding-block:clamp(55px,9vw,120px) 60px}.eyebrow,.number{color:var(--accent);font:600 .8rem/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(2.8rem,7vw,5.8rem);letter-spacing:-.065em;line-height:1.03;margin:20px 0 12px}.role{font-size:clamp(1.2rem,3vw,2rem);color:var(--accent);font-weight:650;margin:0 0 24px}.lead{font-size:clamp(1rem,2vw,1.25rem);max-width:720px;color:var(--muted)}.actions{margin-top:28px}.btn{display:inline-block;padding:12px 20px;border-radius:10px;border:1px solid var(--line);text-decoration:none;font-weight:650}.primary{background:#a3c8ff;color:#101a29;border-color:#a3c8ff}.btn:hover{filter:brightness(1.12)}.metrics,.grid,.skills{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}.metrics{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:44px}.metric,.card,.skill{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}.metric strong{display:block;font-size:clamp(1.5rem,3vw,2.4rem);line-height:1.15;letter-spacing:-.04em}.metric span,.muted{color:var(--muted)}section{padding-block:48px}h2{font-size:clamp(1.8rem,4vw,2.8rem);letter-spacing:-.04em;line-height:1.15;margin:8px 0 24px}h3{font-size:1.45rem;line-height:1.2;margin:14px 0 5px}.card{display:flex;flex-direction:column}.card.featured{grid-column:1/-1;border-color:#41638e;background:linear-gradient(125deg,#162b43,#111a28 70%)}.card p{color:var(--muted)}.status{font-size:.8rem;color:#b4dbf5}.tech{font: .85rem/1.7 ui-monospace,monospace;color:#c0cfe1;margin-top:auto;padding-top:12px}.projectlink{margin-top:18px;align-self:flex-start}.skills{grid-template-columns:repeat(3,minmax(0,1fr))}.skill h3{font-size:1.05rem;margin-top:0}.skill p{color:var(--muted);margin-bottom:0}.about{max-width:790px;color:var(--muted);font-size:1.12rem}.contact{border-top:1px solid var(--line)}footer{padding-block:25px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}@media(max-width:700px){.grid,.skills{grid-template-columns:1fr}.metrics{grid-template-columns:1fr}.metric{padding:16px}.navlinks{order:3;width:100%;gap:18px}.hero{padding-top:48px}.card{padding:20px}html{scroll-padding-top:9rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-    body {
-      font-family: "Inter", sans-serif;
-      background:
-        radial-gradient(circle at top, rgba(59, 130, 246, 0.14), transparent 30%),
-        linear-gradient(180deg, #020617 0%, #0f172a 100%);
-    }
+/* Visual system: editorial tech, native CSS, no external assets. */
+:root{--bg:#080b12;--panel:#111722;--text:#f5f7ff;--muted:#aebbd0;--accent:#a6c8ff;--line:#273144}
+body{background:radial-gradient(ellipse at 85% 5%,#202044 0,transparent 34rem),radial-gradient(ellipse at 0% 45%,#10243b 0,transparent 40rem),var(--bg)}
+.wrap{max-width:1240px}header{background:#080b12e8;backdrop-filter:blur(18px)}nav{padding-block:16px}.brand{display:flex;align-items:center;gap:10px;letter-spacing:-.035em}.brandmark{display:grid;place-items:center;width:35px;height:35px;background:linear-gradient(145deg,#b7d4ff,#ad9fff);color:#111527;border-radius:10px;font-size:12px;letter-spacing:-.05em}.navlinks a:hover{color:white}.lang{border:1px solid var(--line);padding:3px;border-radius:12px}.lang button{border-color:transparent;font-size:12px}.lang button[aria-pressed=true]{background:#27354d;border-color:#465b7d}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:24px;padding-block:clamp(65px,9vw,120px) 42px}.hero h1{font-size:clamp(3.3rem,7.5vw,6.8rem);letter-spacing:-.085em;max-width:8ch;background:linear-gradient(125deg,#fff 35%,#a4bce9 100%);background-clip:text;-webkit-background-clip:text;color:transparent}.role{font-size:clamp(1.05rem,2vw,1.55rem);letter-spacing:-.025em;color:#c1c5f7}.lead{font-size:1.05rem}.availability{display:flex;align-items:center;gap:9px;letter-spacing:.035em;text-transform:none;color:#c7d9f6}.availability:before{content:"";width:8px;height:8px;border-radius:50%;background:#6ee7b7;box-shadow:0 0 14px #6ee7b788;flex:none}.btn{border-radius:12px;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(120deg,#b4d4ff,#b7a7ff);border:0;box-shadow:0 8px 30px #8c9aff25}.actions>a:not(.btn){font-size:.9rem;text-decoration:none}
+.hero-art{position:relative;display:grid;place-items:center;aspect-ratio:1;max-width:420px;width:100%;justify-self:end;isolation:isolate;background:radial-gradient(circle,#6376d52a,transparent 67%);overflow:hidden}.orbit{position:absolute;border:1px solid #8295da42;border-radius:50%;width:82%;height:82%}.orbit2{width:63%;height:63%;border-style:dashed;transform:rotate(-25deg)}.orbit3{width:95%;height:95%;border-color:#8295da20}.core{display:grid;place-content:center;text-align:center;width:45%;aspect-ratio:1;border-radius:30%;border:1px solid #a8b9ff70;background:linear-gradient(145deg,#273b61,#171a35);box-shadow:0 0 60px #8295ff30,inset 0 0 30px #a8b9ff12;transform:rotate(-8deg)}.core>span{font-size:clamp(2rem,5vw,4.5rem);font-weight:800;letter-spacing:-.12em;line-height:1.1}.core>span>span{color:#a7b9ff}.core small,.sat{font:600 10px/1.4 ui-monospace,monospace;letter-spacing:.12em;color:#c6d3ff}.sat{position:absolute;border:1px solid #6378a965;background:#121a2b;padding:8px 12px;border-radius:8px;box-shadow:0 6px 20px #0004}.sat1{top:14%;left:10%}.sat2{top:37%;right:0}.sat3{bottom:15%;left:14%}
+.metrics{grid-column:1/-1;gap:0;margin-top:26px;border:1px solid var(--line);border-radius:18px;background:#111725a8;overflow:hidden}.metric{background:none;border:0;border-radius:0;padding:25px 28px}.metric+.metric{border-left:1px solid var(--line)}.metric strong{font-size:clamp(1.6rem,3vw,2.6rem);color:#dce7ff}.metric span{display:block;font-size:.85rem;margin-top:8px}
+section:not(.hero){padding-block:65px}h2{font-size:clamp(2rem,4vw,3.3rem);margin-bottom:32px}.grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}.card{grid-column:span 6;position:relative;overflow:hidden;border-radius:22px;padding:26px;background:linear-gradient(150deg,#182131,#10151f 70%);transition:transform .25s,border-color .25s,box-shadow .25s}.card:hover{transform:translateY(-4px);border-color:#687cb4;box-shadow:0 18px 40px #0003}.card.featured{grid-column:span 7;background:linear-gradient(145deg,#172f47,#101722 75%)}.card:nth-child(2){grid-column:span 5;background:linear-gradient(145deg,#28243e,#131722 75%)}.card h3{font-size:clamp(1.6rem,3vw,2.25rem);letter-spacing:-.05em;margin-top:22px}.card>strong{font-size:.95rem;color:#dce5fa}.card p{font-size:.94rem}.number{display:flex;gap:8px;align-items:center;letter-spacing:.04em}.status{text-transform:none;letter-spacing:0}.tech{font-size:.75rem;border-top:1px solid var(--line);margin-top:auto;padding-top:14px}.projectlink{font-weight:650;text-decoration:none}
+.art{height:220px;display:flex;align-items:center;justify-content:center;margin:20px 0 0;border:1px solid #8295da25;border-radius:14px;overflow:hidden;position:relative;background:radial-gradient(ellipse at 50% 100%,#304d7955,#101725 70%)}.window{width:86%;border:1px solid #778cb85e;border-radius:9px;overflow:hidden;background:#0b111b;box-shadow:0 15px 40px #0007;transform:rotate(-2deg)}.windowbar,.windowfoot{display:flex;align-items:center;gap:5px;padding:8px 10px;background:#172131;font:9px ui-monospace,monospace;color:#b9c9df}.windowbar i{width:6px;height:6px;background:#7d91ac;border-radius:50%}.windowbar span{margin-left:auto}.windowfoot{justify-content:space-between}.pool{position:relative;height:120px;background:linear-gradient(135deg,#126b8f,#113e6a);padding:18px 14px}.lanes{height:100%;display:grid;gap:4px;transform:skewY(-4deg)}.lanes>div{border-bottom:2px dashed #a6e0f5a0;display:flex;align-items:center;gap:12px;font:9px monospace;color:white}.lanes i{display:block;height:4px;width:34px;border-radius:6px;background:#e0f7ff;box-shadow:0 0 8px #fff}.lanes>div:nth-child(2n) i{margin-left:25%}.live-label{position:absolute;z-index:1;top:7px;right:8px;background:#922e42;color:white;padding:3px 7px;border-radius:4px;font:9px monospace}.live-label b{display:inline-block;width:5px;height:5px;border-radius:50%;background:white}.broadcast{position:absolute;bottom:6px;right:9px;background:#101d34;color:#fff;padding:4px 8px;font:800 11px system-ui;letter-spacing:.03em}.broadcast span{color:#7dd3fc}.ide-art{background:radial-gradient(ellipse at bottom,#6555a343,#121526 70%)}.ide-art .window{transform:rotate(2deg)}.editor{display:flex;min-height:120px}.sidebar{padding:10px;color:#8592ad;background:#131c2b;font:15px/1.6 monospace}.code{padding:14px 7px;font:clamp(8px,1vw,11px)/1.9 ui-monospace,monospace;white-space:nowrap;color:#dbe4f6}.code span{color:#8290aa}.code em{color:#c6a6ff;font-style:normal}.code b{color:#8fc5ff}.code strong{color:#8be1c0}.shop-art,.ai-art{height:150px;gap:20px;padding:20px}.shop-art{background:linear-gradient(140deg,#123530,#121b27)}.mini-icon{font-size:35px;color:#89e6bd}.mini-lines{width:38%;display:grid;gap:8px}.mini-lines i{height:5px;background:#a9bddc55;border-radius:5px}.mini-lines i:nth-child(2){width:70%}.mini-lines i:nth-child(3){width:85%}.mini-chart,.wave{height:70px;display:flex;align-items:end;gap:5px}.mini-chart i{width:10px;border-radius:3px;background:#78d9b2}.ai-art{background:linear-gradient(140deg,#292440,#151b2b)}.wave{align-items:center;gap:4px}.wave i{width:4px;background:#b9a6ff;border-radius:5px}
+.skills{gap:12px}.skill{border-radius:16px;background:#121925a8;padding:22px}.skill h3{color:#dce6ff}.skill h3:before{content:"";display:block;width:23px;height:4px;background:linear-gradient(90deg,#8bbdff,#b8a7ff);border-radius:4px;margin-bottom:16px}.skill p{font-size:.9rem}#about{border-top:1px solid var(--line)}.contact{padding:clamp(24px,5vw,56px)!important;border:1px solid #6576b15c;border-radius:24px;background:radial-gradient(ellipse at 100% 0%,#3c366655,transparent 70%),#151d2c;margin-bottom:65px}.contact h2{margin-bottom:16px}footer{font-size:.8rem}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.hero-art{max-width:300px;justify-self:center}.hero h1{max-width:none}.card.featured,.card:nth-child(2){grid-column:span 6}.art{height:190px}}@media(max-width:650px){.brandname{display:none}.navlinks{gap:12px}.navlinks a{font-size:.8rem}.hero{gap:12px}.hero-art{max-width:240px}.hero h1{font-size:clamp(3rem,13vw,4.7rem)}.metrics{grid-template-columns:1fr}.metric+.metric{border-left:0;border-top:1px solid var(--line)}.metric{padding:18px}.card,.card.featured,.card:nth-child(2){grid-column:1/-1;padding:20px}.art{height:195px}.shop-art,.ai-art{height:130px}.skills{grid-template-columns:1fr}section:not(.hero){padding-block:42px}.contact{margin-bottom:42px}.actions{gap:10px}.btn{padding:11px 15px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.card:hover,.btn:hover{transform:none}}
 
-    .glass {
-      background: rgba(15, 23, 42, 0.65);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border: 1px solid rgba(148, 163, 184, 0.12);
-    }
-
-    .gradient-text {
-      background: linear-gradient(90deg, #ffffff, #93c5fd);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .badge {
-      border: 1px solid rgba(148, 163, 184, 0.18);
-      background: rgba(30, 41, 59, 0.7);
-      color: #cbd5e1;
-      transition: all 0.25s ease;
-    }
-
-    .badge:hover {
-      transform: translateY(-2px);
-      border-color: rgba(96, 165, 250, 0.35);
-      color: #fff;
-    }
-
-    .project-card {
-      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-    }
-
-    .project-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 20px 60px rgba(2, 6, 23, 0.45);
-      border-color: rgba(96, 165, 250, 0.25);
-    }
-
-    .fade-up {
-      opacity: 0;
-      transform: translateY(18px);
-      animation: fadeUp 0.8s ease forwards;
-    }
-
-    .fade-up-delay-1 { animation-delay: 0.12s; }
-    .fade-up-delay-2 { animation-delay: 0.24s; }
-    .fade-up-delay-3 { animation-delay: 0.36s; }
-
-    @keyframes fadeUp {
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .grid-bg {
-      background-image:
-        linear-gradient(rgba(148,163,184,0.06) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(148,163,184,0.06) 1px, transparent 1px);
-      background-size: 32px 32px;
-      mask-image: linear-gradient(to bottom, rgba(0,0,0,1), rgba(0,0,0,0.15));
-    }
-  </style>
+</style>
 </head>
-<body class="text-slate-100 min-h-screen">
-
-  <!-- Background -->
-  <div class="fixed inset-0 grid-bg pointer-events-none"></div>
-
-  <!-- NAV -->
-  <header class="sticky top-0 z-50 border-b border-white/5 bg-slate-950/70 backdrop-blur-xl">
-    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-      <a href="#" class="text-lg md:text-xl font-extrabold tracking-tight">
-        Walter<span class="text-blue-400">.</span>
-      </a>
-
-      <div class="hidden md:flex items-center gap-6 text-sm text-slate-300">
-        <a href="#about" class="hover:text-white transition" id="navAbout">About</a>
-        <a href="#projects" class="hover:text-white transition" id="navProjects">Projects</a>
-        <a href="#contact" class="hover:text-white transition" id="navContact">Contact</a>
-      </div>
-
-      <div class="flex items-center gap-2">
-        <button onclick="setLang('es')" class="px-3 py-1.5 rounded-lg text-sm border border-white/10 hover:border-white/20 hover:bg-white/5 transition">ES</button>
-        <button onclick="setLang('en')" class="px-3 py-1.5 rounded-lg text-sm border border-white/10 hover:border-white/20 hover:bg-white/5 transition">EN</button>
-      </div>
-    </nav>
-  </header>
-
-  <!-- HERO -->
-  <section class="relative max-w-6xl mx-auto px-6 pt-20 pb-16 md:pt-28 md:pb-24">
-    <div class="max-w-4xl">
-      <span id="heroBadge" class="fade-up inline-flex items-center gap-2 rounded-full border border-blue-400/20 bg-blue-500/10 px-4 py-2 text-sm text-blue-200">
-        Available for remote front-end opportunities
-      </span>
-
-      <h1 id="title" class="fade-up fade-up-delay-1 mt-6 text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-tight">
-        Front-End Developer building
-        <span class="gradient-text">fast, modern and scalable</span>
-        web experiences
-      </h1>
-
-      <p id="subtitle" class="fade-up fade-up-delay-2 mt-6 max-w-2xl text-base md:text-lg text-slate-300 leading-relaxed">
-        I design and develop polished user interfaces with Angular, JavaScript and Tailwind, focused on performance, usability and clean implementation.
-      </p>
-
-      <!-- Recruiter CTA -->
-      <div class="fade-up fade-up-delay-3 mt-8 flex flex-col sm:flex-row gap-4">
-        <a id="ctaPrimary" href="#contact" class="inline-flex items-center justify-center rounded-2xl bg-blue-600 px-6 py-3.5 font-semibold text-white shadow-lg shadow-blue-900/30 hover:bg-blue-500 transition">
-          Hire me for your next front-end project
-        </a>
-        <a id="ctaSecondary" href="#projects" class="inline-flex items-center justify-center rounded-2xl border border-white/10 bg-white/5 px-6 py-3.5 font-semibold text-slate-100 hover:bg-white/10 transition">
-          View selected work
-        </a>
-      </div>
-
-      <!-- Quick value points -->
-      <div class="mt-8 flex flex-wrap gap-3">
-        <span id="quick1" class="badge rounded-full px-4 py-2 text-sm">Responsive UI</span>
-        <span id="quick2" class="badge rounded-full px-4 py-2 text-sm">Reusable Components</span>
-        <span id="quick3" class="badge rounded-full px-4 py-2 text-sm">Performance Focused</span>
-        <span id="quick4" class="badge rounded-full px-4 py-2 text-sm">Remote Collaboration</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about" class="max-w-6xl mx-auto px-6 py-10 md:py-14">
-    <div class="grid lg:grid-cols-[1.1fr_0.9fr] gap-8 items-start">
-      <div class="glass rounded-3xl p-8">
-        <p id="aboutLabel" class="text-sm uppercase tracking-[0.2em] text-blue-300 mb-3">About</p>
-        <h2 id="aboutTitle" class="text-2xl md:text-3xl font-bold mb-4">
-          Front-end development with real product thinking
-        </h2>
-        <p id="aboutText" class="text-slate-300 leading-relaxed">
-          I’m a developer from Argentina focused on building user interfaces that are visually strong, maintainable and fast. My goal is to translate ideas into clean, responsive and production-ready experiences that help businesses present their products better and users interact more easily.
-        </p>
-      </div>
-
-      <div class="glass rounded-3xl p-8">
-        <p id="stackLabel" class="text-sm uppercase tracking-[0.2em] text-blue-300 mb-4">Tech Stack</p>
-        <div class="flex flex-wrap gap-3">
-          <span class="badge rounded-full px-4 py-2 text-sm">Angular</span>
-          <span class="badge rounded-full px-4 py-2 text-sm">JavaScript</span>
-          <span class="badge rounded-full px-4 py-2 text-sm">TypeScript</span>
-          <span class="badge rounded-full px-4 py-2 text-sm">HTML5</span>
-          <span class="badge rounded-full px-4 py-2 text-sm">CSS3</span>
-          <span class="badge rounded-full px-4 py-2 text-sm">Tailwind CSS</span>
-          <span class="badge rounded-full px-4 py-2 text-sm">Firebase</span>
-          <span class="badge rounded-full px-4 py-2 text-sm">Git</span>
-          <span class="badge rounded-full px-4 py-2 text-sm">GitHub</span>
-          <span class="badge rounded-full px-4 py-2 text-sm">Responsive Design</span>
-          <span class="badge rounded-full px-4 py-2 text-sm">API Integration</span>
-          <span class="badge rounded-full px-4 py-2 text-sm">UI/UX</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects" class="max-w-6xl mx-auto px-6 py-14">
-    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10">
-      <div>
-        <p id="projectsLabel" class="text-sm uppercase tracking-[0.2em] text-blue-300 mb-3">Selected Work</p>
-        <h2 id="projectsTitle" class="text-2xl md:text-3xl font-bold">
-          Projects that show product, UI and execution
-        </h2>
-      </div>
-      <p id="projectsText" class="max-w-xl text-slate-400">
-        Each project is designed to showcase practical front-end skills: interface structure, user experience, scalability and clean visual presentation.
-      </p>
-    </div>
-
-    <div class="grid lg:grid-cols-2 gap-8">
-      <!-- Project 1 -->
-      <article class="project-card glass rounded-3xl p-7">
-        <div class="mb-5 flex items-center justify-between">
-          <span id="project1Tag" class="rounded-full bg-blue-500/10 text-blue-200 border border-blue-400/15 px-3 py-1 text-xs font-semibold">
-            Web App
-          </span>
-          <span class="text-xs text-slate-400">01</span>
-        </div>
-
-        <h3 id="project1Title" class="text-2xl font-bold mb-3">
-          Coaching Management Platform
-        </h3>
-
-        <p id="project1Desc" class="text-slate-300 leading-relaxed mb-5">
-          A web application designed to manage clients, sessions, notes and payments in a clear and efficient interface focused on usability.
-        </p>
-
-        <div class="flex flex-wrap gap-2 mb-6">
-          <span class="badge rounded-full px-3 py-1.5 text-xs">Angular</span>
-          <span class="badge rounded-full px-3 py-1.5 text-xs">Firebase</span>
-          <span class="badge rounded-full px-3 py-1.5 text-xs">TypeScript</span>
-          <span class="badge rounded-full px-3 py-1.5 text-xs">Dashboard UI</span>
-        </div>
-
-        <div class="flex items-center gap-4">
-          <a id="project1Live" href="#" class="text-blue-300 hover:text-blue-200 font-medium transition">Live Demo</a>
-          <a id="project1Code" href="https://github.com/someone1a" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-white font-medium transition">Source Code</a>
-        </div>
-      </article>
-
-      <!-- Project 2 -->
-      <article class="project-card glass rounded-3xl p-7">
-        <div class="mb-5 flex items-center justify-between">
-          <span id="project2Tag" class="rounded-full bg-blue-500/10 text-blue-200 border border-blue-400/15 px-3 py-1 text-xs font-semibold">
-            Dashboard
-          </span>
-          <span class="text-xs text-slate-400">02</span>
-        </div>
-
-        <h3 id="project2Title" class="text-2xl font-bold mb-3">
-          Analytics Admin Dashboard
-        </h3>
-
-        <p id="project2Desc" class="text-slate-300 leading-relaxed mb-5">
-          A modern administrative dashboard with reusable UI sections, statistics panels and a clean structure for internal tools and operational workflows.
-        </p>
-
-        <div class="flex flex-wrap gap-2 mb-6">
-          <span class="badge rounded-full px-3 py-1.5 text-xs">Angular</span>
-          <span class="badge rounded-full px-3 py-1.5 text-xs">Tailwind</span>
-          <span class="badge rounded-full px-3 py-1.5 text-xs">Charts</span>
-          <span class="badge rounded-full px-3 py-1.5 text-xs">Reusable Components</span>
-        </div>
-
-        <div class="flex items-center gap-4">
-          <a id="project2Live" href="#" class="text-blue-300 hover:text-blue-200 font-medium transition">Live Demo</a>
-          <a id="project2Code" href="https://github.com/someone1a" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-white font-medium transition">Source Code</a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- RECRUITER CTA SECTION -->
-  <section class="max-w-6xl mx-auto px-6 py-14">
-    <div class="rounded-[2rem] border border-blue-400/15 bg-gradient-to-br from-blue-600/15 via-slate-900/80 to-slate-950 p-8 md:p-10 shadow-2xl shadow-slate-950/50">
-      <div class="max-w-3xl">
-        <p id="recruiterLabel" class="text-sm uppercase tracking-[0.2em] text-blue-300 mb-3">For Recruiters</p>
-        <h2 id="recruiterTitle" class="text-2xl md:text-4xl font-bold mb-4">
-          Looking for a front-end developer with strong UI focus and real execution?
-        </h2>
-        <p id="recruiterText" class="text-slate-300 text-base md:text-lg leading-relaxed mb-7">
-          I’m available for remote opportunities where I can contribute to modern web products, internal tools or client-facing applications with clean implementation, responsive design and attention to performance.
-        </p>
-
-        <div class="flex flex-col sm:flex-row gap-4">
-          <a id="recruiterBtn1" href="mailto:w4lter.carrasc0.eqs@gmail.com" class="inline-flex items-center justify-center rounded-2xl bg-blue-600 px-6 py-3.5 font-semibold hover:bg-blue-500 transition">
-            Contact me by email
-          </a>
-          <a id="recruiterBtn2" href="https://github.com/someone1a" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-2xl border border-white/10 bg-white/5 px-6 py-3.5 font-semibold hover:bg-white/10 transition">
-            Review my GitHub
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="max-w-6xl mx-auto px-6 py-14">
-    <div class="glass rounded-3xl p-8 md:p-10">
-      <p id="contactLabel" class="text-sm uppercase tracking-[0.2em] text-blue-300 mb-3">Contact</p>
-      <h2 id="contactTitle" class="text-2xl md:text-3xl font-bold mb-4">
-        Let’s build something strong
-      </h2>
-      <p id="contactText" class="text-slate-300 mb-6 max-w-2xl">
-        Open to remote front-end roles, freelance opportunities and collaborative product work.
-      </p>
-
-      <div class="flex flex-col gap-3 text-slate-200">
-        <a href="mailto:w4lter.carrasc0.eqs@gmail.com" class="hover:text-blue-300 transition">
-          w4lter.carrasc0.eqs@gmail.com
-        </a>
-        <a href="https://github.com/someone1a" target="_blank" rel="noopener noreferrer" class="hover:text-blue-300 transition">
-          github.com/someone1a
-        </a>
-        <a href="https://waltercarrasco.dev.ar" target="_blank" rel="noopener noreferrer" class="hover:text-blue-300 transition">
-          waltercarrasco.dev.ar
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <footer class="max-w-6xl mx-auto px-6 py-8 text-sm text-slate-500">
-    © 2026 Walter Carrasco. All rights reserved.
-  </footer>
-
-  <script>
-    const content = {
-      en: {
-        navAbout: "About",
-        navProjects: "Projects",
-        navContact: "Contact",
-
-        heroBadge: "Available for remote front-end opportunities",
-        title: "Front-End Developer building fast, modern and scalable web experiences",
-        subtitle: "I design and develop polished user interfaces with Angular, JavaScript and Tailwind, focused on performance, usability and clean implementation.",
-        ctaPrimary: "Hire me for your next front-end project",
-        ctaSecondary: "View selected work",
-        quick1: "Responsive UI",
-        quick2: "Reusable Components",
-        quick3: "Performance Focused",
-        quick4: "Remote Collaboration",
-
-        aboutLabel: "About",
-        aboutTitle: "Front-end development with real product thinking",
-        aboutText: "I’m a developer from Argentina focused on building user interfaces that are visually strong, maintainable and fast. My goal is to translate ideas into clean, responsive and production-ready experiences that help businesses present their products better and users interact more easily.",
-        stackLabel: "Tech Stack",
-
-        projectsLabel: "Selected Work",
-        projectsTitle: "Projects that show product, UI and execution",
-        projectsText: "Each project is designed to showcase practical front-end skills: interface structure, user experience, scalability and clean visual presentation.",
-
-        project1Tag: "Web App",
-        project1Title: "Coaching Management Platform",
-        project1Desc: "A web application designed to manage clients, sessions, notes and payments in a clear and efficient interface focused on usability.",
-
-        project2Tag: "Dashboard",
-        project2Title: "Analytics Admin Dashboard",
-        project2Desc: "A modern administrative dashboard with reusable UI sections, statistics panels and a clean structure for internal tools and operational workflows.",
-
-        projectLive: "Live Demo",
-        projectCode: "Source Code",
-
-        recruiterLabel: "For Recruiters",
-        recruiterTitle: "Looking for a front-end developer with strong UI focus and real execution?",
-        recruiterText: "I’m available for remote opportunities where I can contribute to modern web products, internal tools or client-facing applications with clean implementation, responsive design and attention to performance.",
-        recruiterBtn1: "Contact me by email",
-        recruiterBtn2: "Review my GitHub",
-
-        contactLabel: "Contact",
-        contactTitle: "Let’s build something strong",
-        contactText: "Open to remote front-end roles, freelance opportunities and collaborative product work."
-      },
-
-      es: {
-        navAbout: "Sobre mí",
-        navProjects: "Proyectos",
-        navContact: "Contacto",
-
-        heroBadge: "Disponible para oportunidades remotas en front-end",
-        title: "Desarrollador Front-End creando experiencias web rápidas, modernas y escalables",
-        subtitle: "Diseño y desarrollo interfaces pulidas con Angular, JavaScript y Tailwind, enfocadas en rendimiento, usabilidad e implementación limpia.",
-        ctaPrimary: "Contrátame para tu próximo proyecto front-end",
-        ctaSecondary: "Ver proyectos destacados",
-        quick1: "UI Responsiva",
-        quick2: "Componentes Reutilizables",
-        quick3: "Enfoque en Rendimiento",
-        quick4: "Colaboración Remota",
-
-        aboutLabel: "Sobre mí",
-        aboutTitle: "Desarrollo front-end con mentalidad de producto",
-        aboutText: "Soy un desarrollador de Argentina enfocado en construir interfaces visualmente sólidas, mantenibles y rápidas. Mi objetivo es convertir ideas en experiencias limpias, responsivas y listas para producción que ayuden a las empresas a presentar mejor sus productos y a los usuarios a interactuar con más facilidad.",
-        stackLabel: "Tecnologías",
-
-        projectsLabel: "Trabajo Destacado",
-        projectsTitle: "Proyectos que demuestran producto, UI y ejecución",
-        projectsText: "Cada proyecto está pensado para mostrar habilidades prácticas de front-end: estructura de interfaz, experiencia de usuario, escalabilidad y presentación visual limpia.",
-
-        project1Tag: "Aplicación Web",
-        project1Title: "Plataforma de Gestión para Coaching",
-        project1Desc: "Aplicación web diseñada para gestionar clientes, sesiones, notas y pagos mediante una interfaz clara y eficiente enfocada en la usabilidad.",
-
-        project2Tag: "Dashboard",
-        project2Title: "Dashboard Administrativo con Analíticas",
-        project2Desc: "Dashboard administrativo moderno con secciones reutilizables de UI, paneles de estadísticas y una estructura limpia para herramientas internas y flujos operativos.",
-
-        projectLive: "Demo",
-        projectCode: "Código",
-
-        recruiterLabel: "Para Reclutadores",
-        recruiterTitle: "¿Buscas un desarrollador front-end con fuerte enfoque en UI y capacidad real de ejecución?",
-        recruiterText: "Estoy disponible para oportunidades remotas donde pueda aportar en productos web modernos, herramientas internas o aplicaciones orientadas al cliente con implementación limpia, diseño responsivo y atención al rendimiento.",
-        recruiterBtn1: "Contactarme por email",
-        recruiterBtn2: "Ver mi GitHub",
-
-        contactLabel: "Contacto",
-        contactTitle: "Construyamos algo sólido",
-        contactText: "Disponible para roles remotos de front-end, trabajos freelance y colaboración en productos digitales."
-      }
-    };
-
-    function setLang(lang) {
-      document.documentElement.lang = lang;
-
-      const ids = [
-        "navAbout","navProjects","navContact",
-        "heroBadge","title","subtitle","ctaPrimary","ctaSecondary",
-        "quick1","quick2","quick3","quick4",
-        "aboutLabel","aboutTitle","aboutText","stackLabel",
-        "projectsLabel","projectsTitle","projectsText",
-        "project1Tag","project1Title","project1Desc",
-        "project2Tag","project2Title","project2Desc",
-        "recruiterLabel","recruiterTitle","recruiterText","recruiterBtn1","recruiterBtn2",
-        "contactLabel","contactTitle","contactText"
-      ];
-
-      ids.forEach(id => {
-        const el = document.getElementById(id);
-        if (el && content[lang][id]) {
-          el.innerText = content[lang][id];
-        }
-      });
-
-      document.getElementById("project1Live").innerText = content[lang].projectLive;
-      document.getElementById("project1Code").innerText = content[lang].projectCode;
-      document.getElementById("project2Live").innerText = content[lang].projectLive;
-      document.getElementById("project2Code").innerText = content[lang].projectCode;
-    }
-  </script>
-</body>
-</html>
+<body>
+<a href="#main" class="skip" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
+<header><nav class="wrap" aria-label="Principal"><a class="brand" href="#main"><span class="brandmark">WC</span><span class="brandname">Walter Carrasco<span style="color:var(--accent)">.</span></span></a><div class="navlinks"><a href="#projects"><span data-es="Proyectos" data-en="Projects">Proyectos</span></a><a href="#skills"><span data-es="Tecnologías" data-en="Skills">Tecnologías</span></a><a href="#about"><span data-es="Sobre mí" data-en="About">Sobre mí</span></a><a href="#contact"><span data-es="Contacto" data-en="Contact">Contacto</span></a></div><div class="lang"><button type="button" data-lang="es" aria-pressed="true" lang="es">ES</button><button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button></div></nav></header>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="name">
+<div class="hero-copy"><p class="eyebrow availability" data-es="Argentina · Disponible para proyectos remotos" data-en="Argentina · Available for remote projects">Argentina · Disponible para proyectos remotos</p>
+<h1 id="name">Walter Carrasco<span style="color:var(--accent)">.</span></h1>
+<p class="role">Software Developer &amp; Streaming Infrastructure</p>
+<p class="lead" data-es="Construyo productos digitales, aplicaciones nativas y plataformas de transmisión en tiempo real. Combino desarrollo frontend, backend e infraestructura con foco en rendimiento, accesibilidad y experiencia de usuario." data-en="I build digital products, native applications and real-time streaming platforms. I combine frontend development, backend and infrastructure with a focus on performance, accessibility and user experience.">Construyo productos digitales, aplicaciones nativas y plataformas de transmisión en tiempo real. Combino desarrollo frontend, backend e infraestructura con foco en rendimiento, accesibilidad y experiencia de usuario.</p>
+<div class="actions"><a class="btn primary" href="#projects"><span data-es="Explorar proyectos" data-en="Explore projects">Explorar proyectos</span></a><a class="btn" href="#contact"><span data-es="Trabajemos juntos" data-en="Let's work together">Trabajemos juntos</span></a><a href="https://github.com/someone1a">GitHub ↗</a></div>
+</div><div class="hero-art" aria-hidden="true"><div class="orbit orbit1"></div><div class="orbit orbit2"></div><div class="orbit orbit3"></div><div class="core"><span>W<span>C</span></span><small>DEVELOPER</small></div><span class="sat sat1">01 / WEB</span><span class="sat sat2">02 / RUST</span><span class="sat sat3">03 / LIVE</span></div><div class="metrics"><div class="metric"><strong>100+</strong><span data-es="Espectadores simultáneos · Planeta Crol" data-en="Concurrent viewers · Planeta Crol">Espectadores simultáneos · Planeta Crol</span></div><div class="metric"><strong>Rust + GPUI</strong><span data-es="Desarrollo nativo · Nexo IDE" data-en="Native development · Nexo IDE">Desarrollo nativo · Nexo IDE</span></div><div class="metric"><strong>End-to-end</strong><span data-es="De la interfaz a la infraestructura" data-en="From interface to infrastructure">De la interfaz a la infraestructura</span></div></div>
+</section>
+<section id="projects"><p class="eyebrow" data-es="01 / Trabajo seleccionado" data-en="01 / Selected work">01 / Trabajo seleccionado</p><h2 data-es="Productos que construyo" data-en="Products I build">Productos que construyo</h2><div class="grid">
+<article class="card featured"><div class="number">01 / <span class="status" data-es="Validado en evento real" data-en="Validated at a live event">Validado en evento real</span></div><div class="art live-art" aria-hidden="true"><div class="window"><div class="windowbar"><i></i><i></i><i></i><span>PLANETA / CONTROL</span></div><div class="pool"><div class="live-label"><b></b> LIVE</div><div class="lanes"><div><span>1</span><i></i></div><div><span>2</span><i></i></div><div><span>3</span><i></i></div><div><span>4</span><i></i></div><div><span>5</span><i></i></div></div><div class="broadcast">PLANETA<span>CROL</span></div></div><div class="windowfoot"><span>● STREAM</span><span>1080p · HLS</span></div></div></div><h3>Planeta Crol</h3><strong data-es="Plataforma de streaming deportivo" data-en="Sports streaming platform">Plataforma de streaming deportivo</strong><p data-es="Construí una plataforma propia para transmitir competencias de natación, con video adaptativo, chat moderado y resultados en tiempo real. En noviembre de 2026 superó los 100 espectadores simultáneos según los registros de audiencia del proyecto." data-en="I built an independent platform for swimming competitions, with adaptive video, moderated chat and real-time results. In November 2026 it exceeded 100 concurrent viewers according to project audience records.">Construí una plataforma propia para transmitir competencias de natación, con video adaptativo, chat moderado y resultados en tiempo real. En noviembre de 2026 superó los 100 espectadores simultáneos según los registros de audiencia del proyecto.</p><div class="tech">Angular · FastAPI · Firebase · Docker · OvenMediaEngine · WebRTC · HLS</div><a class="projectlink" href="https://torneo-natacion-esquel.online"><span data-es="Sitio del proyecto" data-en="Project website">Sitio del proyecto</span> ↗</a></article>
+<article class="card"><div class="number">02 / <span class="status" data-es="En desarrollo" data-en="In development">En desarrollo</span></div><div class="art ide-art" aria-hidden="true"><div class="window"><div class="windowbar"><i></i><i></i><i></i><span>NEXO IDE / main.rs</span></div><div class="editor"><div class="sidebar">⌘<br>◇<br>⊞<br>⌕</div><div class="code"><span>01</span> <em>fn</em> main() {<br><span>02</span> &nbsp; <b>let</b> editor = Nexo::new();<br><span>03</span> &nbsp; editor.<strong>run</strong>();<br><span>04</span> }</div></div><div class="windowfoot"><span>Rust</span><span>UTF-8</span></div></div></div><h3>Nexo IDE</h3><strong data-es="Editor nativo para desarrolladores" data-en="Native code editor">Editor nativo para desarrolladores</strong><p data-es="Desarrollo un editor de código en Rust y GPUI, sin Electron ni Chromium, con foco en consumo de recursos, arquitectura modular y equipos educativos. El proyecto está en desarrollo activo." data-en="I am developing a native code editor in Rust and GPUI, without Electron or Chromium, focused on resource efficiency, modular architecture and educational computers. The project is in active development.">Desarrollo un editor de código en Rust y GPUI, sin Electron ni Chromium, con foco en consumo de recursos, arquitectura modular y equipos educativos. El proyecto está en desarrollo activo.</p><div class="tech">Rust · GPUI · GitHub Actions · Testing</div></article>
+<article class="card"><div class="number">03 / <span class="status" data-es="Proyecto propio" data-en="Independent project">Proyecto propio</span></div><div class="art shop-art" aria-hidden="true"><div class="mini-icon">↗</div><div class="mini-lines"><i></i><i></i><i></i></div><div class="mini-chart"><i style="height:35%"></i><i style="height:54%"></i><i style="height:42%"></i><i style="height:78%"></i><i style="height:65%"></i><i style="height:95%"></i></div></div><h3>Esquel Ahorra</h3><strong data-es="Software para el comercio local" data-en="Software for local commerce">Software para el comercio local</strong><p data-es="Aplicación orientada al comercio local con frontend Angular, API propia y gestión de acceso mediante roles." data-en="An application for local commerce with an Angular frontend, a dedicated API and role-based access management.">Aplicación orientada al comercio local con frontend Angular, API propia y gestión de acceso mediante roles.</p><div class="tech">Angular · Python · FastAPI</div></article>
+<article class="card"><div class="number">04 / <span class="status" data-es="En desarrollo" data-en="In development">En desarrollo</span></div><div class="art ai-art" aria-hidden="true"><div class="wave"><i style="height:15%"></i><i style="height:30%"></i><i style="height:50%"></i><i style="height:23%"></i><i style="height:75%"></i><i style="height:95%"></i><i style="height:48%"></i><i style="height:28%"></i><i style="height:65%"></i><i style="height:90%"></i><i style="height:45%"></i><i style="height:20%"></i><i style="height:55%"></i><i style="height:75%"></i><i style="height:30%"></i><i style="height:15%"></i></div><div class="mini-lines"><i></i><i></i><i></i></div></div><h3>Onto AI</h3><strong data-es="Herramientas para profesionales del coaching" data-en="Tools for coaching professionals">Herramientas para profesionales del coaching</strong><p data-es="Proyecto de aplicación de escritorio que explora flujos de transcripción asistida y organización de sesiones de coaching." data-en="A desktop application project exploring assisted transcription workflows and coaching session organization.">Proyecto de aplicación de escritorio que explora flujos de transcripción asistida y organización de sesiones de coaching.</p><div class="tech">Python · PySide6</div></article>
+</div></section>
+<section id="skills"><p class="eyebrow" data-es="02 / Herramientas" data-en="02 / Toolkit">02 / Herramientas</p><h2 data-es="Tecnologías y capacidades" data-en="Technologies and capabilities">Tecnologías y capacidades</h2><div class="skills">
+<article class="skill"><h3 data-es="Frontend" data-en="Frontend">Frontend</h3><p>Angular · TypeScript · JavaScript · HTML · CSS · Tailwind</p></article><article class="skill"><h3 data-es="Backend y datos" data-en="Backend and data">Backend y datos</h3><p>Python · FastAPI · Firebase · REST APIs</p></article><article class="skill"><h3 data-es="Infraestructura" data-en="Infrastructure">Infraestructura</h3><p>Linux · Docker · Nginx · Cloudflare · VPS</p></article><article class="skill"><h3 data-es="Streaming" data-en="Streaming">Streaming</h3><p>OvenMediaEngine · OBS · RTMP · WebRTC · HLS / LL-HLS</p></article><article class="skill"><h3 data-es="Software nativo" data-en="Native software">Software nativo</h3><p>Rust · GPUI · Python · PySide6</p></article><article class="skill"><h3 data-es="Calidad y producto" data-en="Quality and product">Calidad y producto</h3><p>Git · GitHub Actions · UI/UX · Accessibility · Testing</p></article>
+</div></section>
+<section id="about"><p class="eyebrow" data-es="03 / Sobre mí" data-en="03 / About">03 / Sobre mí</p><h2 data-es="Me gusta resolver problemas reales." data-en="I enjoy solving real problems.">Me gusta resolver problemas reales.</h2><p class="about" data-es="Soy desarrollador de Argentina. Mi interés por la tecnología va más allá de las interfaces: disfruto diseñar sistemas completos, desplegarlos y comprobar cómo funcionan en condiciones reales. Mi experiencia en natación también me llevó a desarrollar soluciones digitales para competencias deportivas. Actualmente trabajo en Nexo IDE, explorando cómo hacer más accesibles las herramientas de programación." data-en="I am a developer from Argentina. My interest in technology goes beyond interfaces: I enjoy designing complete systems, deploying them and testing them in real-world conditions. My background in swimming also led me to build digital solutions for sporting events. I am currently working on Nexo IDE, exploring how to make programming tools more accessible.">Soy desarrollador de Argentina. Mi interés por la tecnología va más allá de las interfaces: disfruto diseñar sistemas completos, desplegarlos y comprobar cómo funcionan en condiciones reales. Mi experiencia en natación también me llevó a desarrollar soluciones digitales para competencias deportivas. Actualmente trabajo en Nexo IDE, explorando cómo hacer más accesibles las herramientas de programación.</p></section>
+<section id="contact" class="contact"><p class="eyebrow" data-es="04 / Contacto" data-en="04 / Contact">04 / Contacto</p><h2 data-es="Construyamos algo útil." data-en="Let's build something useful.">Construyamos algo útil.</h2><p class="lead" data-es="Disponible para oportunidades remotas, desarrollo freelance, aplicaciones web e infraestructura de streaming." data-en="Available for remote opportunities, freelance development, web applications and streaming infrastructure.">Disponible para oportunidades remotas, desarrollo freelance, aplicaciones web e infraestructura de streaming.</p><div class="actions"><a class="btn primary" href="mailto:w4lter.carrasc0.eqs@gmail.com"><span data-es="Contactarme por email" data-en="Email me">Contactarme por email</span></a><a class="btn" href="https://github.com/someone1a">GitHub ↗</a></div></section>
+</main><footer class="wrap">© 2026 Walter Carrasco · <span data-es="Hecho en Argentina" data-en="Made in Argentina">Hecho en Argentina</span></footer>
+<script>
+(()=>{const buttons=document.querySelectorAll('[data-lang]');function setLang(lang){lang=lang==='en'?'en':'es';document.documentElement.lang=lang;document.querySelectorAll('[data-es][data-en]').forEach(el=>{el.textContent=el.dataset[lang]});buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));document.querySelector('nav').setAttribute('aria-label',lang==='en'?'Main navigation':'Navegación principal');try{localStorage.setItem('portfolio-language',lang)}catch{}}buttons.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));let saved;try{saved=localStorage.getItem('portfolio-language')}catch{}setLang(saved||'es')})();
+</script></body></html>
